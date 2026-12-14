@@ -1,6 +1,5 @@
 #include <iostream>
-#include <Room.h>
-#include <Player.h>
+#include "Room.h"
 
 using namespace std;
 
@@ -12,7 +11,7 @@ int main(){
     // Player * player;
     // Room * room; 
 
-    Room room(5, 10);
+    Room room(20, 10); // change the size of map
 
     room.draw();
 
@@ -24,5 +23,5 @@ int main(){
         // draw 
     }
     */
-    return 0    
+    return 0;    
 }

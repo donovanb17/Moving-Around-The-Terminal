@@ -1,4 +1,6 @@
-#include "Room.h"
+#ifndef ROOM_H
+#define ROOM_H
+
 /* The map has a wall of # characters all the way around its edge. 
 More # characters are distributed around the inside of the map, 
 and they act as walls too. */
@@ -10,7 +12,7 @@ and they act as walls too. */
 // w moves up, a left, s down, and d right. The @ never moves onto a #: if the next space is a wall, it stays where it is.
 class Room {
     private:
-        Player * player; 
+        // Player * player; 
         int width;
         int height;
         char ** map;
@@ -23,4 +25,6 @@ class Room {
 
 
 
-}
+};
+#endif
+

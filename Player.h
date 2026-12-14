@@ -8,6 +8,6 @@ class Player{
 
 
     public:
-        bool move(char key, Room * room)
+        bool move(char key, Room * room);
 
-}
+};
